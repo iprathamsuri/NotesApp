@@ -1,0 +1,47 @@
+.form {
+  max-width: 520px;
+  margin: 3rem auto;
+  background: var(--bg-card);
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+}
+
+.form h2 {
+  margin-bottom: 1.5rem;
+  color: var(--accent);
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  background: #020617;
+  border: 1px solid #1e293b;
+  color: var(--text-main);
+  padding: 0.75rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.form input:focus,
+.form textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.form button {
+  width: 100%;
+  background: var(--accent);
+  color: #020617;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.form button:hover {
+  background: var(--accent-soft);
+}

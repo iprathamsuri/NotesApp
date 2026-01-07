@@ -1,0 +1,21 @@
+:root {
+  --bg-main: #0f172a;
+  --bg-card: #111827;
+  --bg-muted: #020617;
+  --accent: #38bdf8;
+  --accent-soft: #7dd3fc;
+  --text-main: #e5e7eb;
+  --text-muted: #94a3b8;
+  --danger: #ef4444;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--bg-main);
+  color: var(--text-main);
+}
